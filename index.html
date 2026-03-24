@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Borse all&#39;uncinetto fatte a mano</title>
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome for social icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-dBwexvFspIXkBcYw4pni4RB3faD/ma4fYhZHJ8+mZvP95kW+4vZUYVF8Y8+qTUtQ6/gY4kV5h8lmqBpMG5j/Qw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <!-- Header and navigation -->
+  <header>
+    <div class="navbar">
+      <h1>Borse all&#39;uncinetto</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">Chi siamo</a></li>
+        <li><a href="contact.html">Contatti</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero section -->
+  <section class="hero">
+    <h2>Borse fatte a mano con amore</h2>
+    <p>Ogni borsa è realizzata a uncinetto da mani esperte, usando materiali di qualità e tanta passione. Esplora i nostri modelli unici pensati per accompagnarti ogni giorno.</p>
+    <a href="shop.html" class="btn">Scopri la collezione</a>
+  </section>
+
+  <!-- Featured products section -->
+  <section class="container">
+    <h2>Borse in evidenza</h2>
+    <p>Una selezione delle nostre creazioni preferite.</p>
+    <div class="product-grid">
+      <!-- Product 1 -->
+      <div class="product-card">
+        <img src="placeholder_light_gray_block.png" alt="Borsa rosa a uncinetto">
+        <div class="product-info">
+          <h3>Borsa Rosa</h3>
+          <p>Morbida borsa a uncinetto di color rosa pastello, impreziosita da manici intrecciati. Perfetta per aggiungere un tocco romantico al tuo outfit.</p>
+          <span class="price">€45</span>
+          <a href="mailto:info@esempio.it?subject=Ordine%20Borsa%20Rosa&body=Buongiorno,%20vorrei%20ordinare%20la%20Borsa%20Rosa.%20Attendo%20informazioni%20su%20spedizione%20e%20pagamento." class="btn">Ordina via email</a>
+        </div>
+      </div>
+      <!-- Product 2 -->
+      <div class="product-card">
+        <img src="placeholder_light_gray_block.png" alt="Borsa a tracolla beige">
+        <div class="product-info">
+          <h3>Borsa Tracolla Beige</h3>
+          <p>Borsa a tracolla in filato beige con chiusura a bottone. Leggera e capiente, ideale per le giornate in città.</p>
+          <span class="price">€50</span>
+          <a href="mailto:info@esempio.it?subject=Ordine%20Borsa%20Tracolla%20Beige&body=Buongiorno,%20vorrei%20ordinare%20la%20Borsa%20Tracolla%20Beige.%20Attendo%20informazioni%20su%20spedizione%20e%20pagamento." class="btn">Ordina via email</a>
+        </div>
+      </div>
+      <!-- Product 3 -->
+      <div class="product-card">
+        <img src="placeholder_light_gray_block.png" alt="Shopper blu a uncinetto">
+        <div class="product-info">
+          <h3>Shopper Blu</h3>
+          <p>Shopper a uncinetto in color blu navy con dettagli in legno. Robusta e spaziosa per i tuoi acquisti quotidiani.</p>
+          <span class="price">€60</span>
+          <a href="mailto:info@esempio.it?subject=Ordine%20Shopper%20Blu&body=Buongiorno,%20vorrei%20ordinare%20la%20Shopper%20Blu.%20Attendo%20informazioni%20su%20spedizione%20e%20pagamento." class="btn">Ordina via email</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About snippet -->
+  <section class="container about">
+    <img src="placeholder_light_gray_block.png" alt="Madre che lavora a uncinetto" />
+    <div class="about-text">
+      <h3>La nostra storia</h3>
+      <p>Il nostro negozio nasce dalla passione di una madre per l&#39;arte dell&#39;uncinetto. Ogni borsa è frutto di ore di lavoro, creatività e cura per i dettagli. Crediamo nella bellezza delle cose fatte a mano e nella loro capacità di raccontare una storia.</p>
+      <p>Scopri di più sulla nostra filosofia e sui materiali che utilizziamo nella pagina <a href="about.html">Chi siamo</a>.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; <span id="current-year"></span> Borse all&#39;uncinetto. Tutti i diritti riservati.</p>
+    <div class="social-icons">
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+    </div>
+  </footer>
+
+  <!-- Small script to set the current year in the footer -->
+  <script>
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

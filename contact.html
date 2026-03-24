@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contatti – Borse all&#39;uncinetto</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-dBwexvFspIXkBcYw4pni4RB3faD/ma4fYhZHJ8+mZvP95kW+4vZUYVF8Y8+qTUtQ6/gY4kV5h8lmqBpMG5j/Qw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <h1>Borse all&#39;uncinetto</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">Chi siamo</a></li>
+        <li><a href="contact.html">Contatti</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="container">
+    <h2>Contattaci</h2>
+    <p>Per qualsiasi domanda, richiesta su ordini o per personalizzazioni, compila il modulo qui sotto o scrivici direttamente a <a href="mailto:info@esempio.it">info@esempio.it</a>. Risponderemo al più presto!</p>
+
+    <form action="mailto:info@esempio.it" method="post" enctype="text/plain">
+      <label for="name">Nome e Cognome</label>
+      <input type="text" id="name" name="Nome" placeholder="Il tuo nome" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="Email" placeholder="Il tuo indirizzo email" required>
+
+      <label for="message">Messaggio</label>
+      <textarea id="message" name="Messaggio" rows="6" placeholder="Scrivi qui la tua richiesta" required></textarea>
+
+      <button type="submit">Invia Messaggio</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; <span id="current-year"></span> Borse all&#39;uncinetto. Tutti i diritti riservati.</p>
+    <div class="social-icons">
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

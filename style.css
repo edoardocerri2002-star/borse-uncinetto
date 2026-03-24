@@ -1,0 +1,367 @@
+/*
+  Global Stylesheet for Crochet Bag E‑commerce Site
+
+  This stylesheet defines the look and feel of the handmade crochet bag store.
+  The design follows best practices for ecommerce sites: clean typography, a
+  consistent colour palette and generous white space to let the products
+  breathe. Navigation is simple and sticky at the top for easy access, and
+  responsive media queries ensure the site works well on mobile devices as
+  recommended for ecommerce design【317375268888415†L194-L202】 and handmade
+  handbag sites【682713450395506†L105-L114】.
+*/
+
+/* Import a friendly sans‑serif font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');
+
+/* Root variables for colours and sizes */
+:root {
+  /* Colour palette revised for a more vibrant, modern look */
+  --primary-colour: #e07a5f;     /* deep coral accent */
+  --secondary-colour: #fce8e0;   /* very light peach for backgrounds */
+  --accent-colour: #9b5de5;      /* complementary purple for highlights */
+  --text-colour: #333333;
+  --background-colour: #fdf6f3;
+  --max-width: 1200px;
+}
+
+/* Reset some default margins and set base font */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.6;
+  background-color: var(--background-colour);
+  color: var(--text-colour);
+}
+
+a {
+  color: var(--primary-colour);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #b36047;
+}
+
+/* Header and navigation */
+header {
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-colour);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+}
+
+.nav-links li {
+  margin-left: 1.5rem;
+}
+
+.nav-links a {
+  font-weight: 500;
+  color: var(--text-colour);
+}
+
+.nav-links a:hover {
+  color: var(--primary-colour);
+}
+
+/* Hero section
+ * The hero uses a background image of crochet yarn with a translucent overlay
+ * to create depth while keeping text readable. It occupies most of the
+ * viewport height and centers its content. */
+.hero {
+  background: linear-gradient(to bottom, rgba(253, 246, 243, 0.85), rgba(253, 246, 243, 0.95)), url('hero_bg.png') center/cover no-repeat;
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.hero h2 {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  color: var(--primary-colour);
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.hero p {
+  font-size: 1.25rem;
+  max-width: 700px;
+  margin-bottom: 2rem;
+  color: var(--text-colour);
+  line-height: 1.6;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--primary-colour);
+  color: #fff;
+  border-radius: 6px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #c66b55;
+  transform: translateY(-2px);
+}
+
+/* Section container */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* Styled section headings */
+.container > h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  color: var(--primary-colour);
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+.container > h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary-colour), var(--accent-colour));
+  margin: 0.5rem auto 0;
+  border-radius: 2px;
+}
+
+/* Product grid */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.product-card {
+  background-color: #ffffff;
+  border: 1px solid #f0e0dc;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+}
+
+/* Decorative top bar on product cards */
+.product-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary-colour), var(--accent-colour));
+}
+}
+
+.product-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.product-info {
+  padding: 1rem;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-info h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: var(--primary-colour);
+}
+
+.product-info p {
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+  flex-grow: 1;
+}
+
+.product-info .price {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.product-info .btn {
+  align-self: flex-start;
+}
+
+/* About section */
+.about {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 2.5rem;
+  background-color: var(--secondary-colour);
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.about img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 6px;
+  object-fit: cover;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: var(--primary-colour);
+}
+
+.about-text p {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* Footer */
+footer {
+  background-color: #fff;
+  border-top: 1px solid #eee;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+footer p {
+  margin-bottom: 1rem;
+}
+
+.social-icons a {
+  margin: 0 0.5rem;
+  font-size: 1.5rem;
+  color: var(--primary-colour);
+  transition: color 0.2s ease;
+}
+
+.social-icons a:hover {
+  color: #b36047;
+}
+
+/* Contact form */
+form {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+form label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+form input:focus,
+form textarea:focus {
+  outline: none;
+  border-color: var(--primary-colour);
+}
+
+form button {
+  padding: 0.75rem 1.5rem;
+  background-color: var(--primary-colour);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+form button:hover {
+  background-color: #b36047;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .about {
+    flex-direction: column;
+  }
+  .navbar h1 {
+    font-size: 1.3rem;
+  }
+  .nav-links {
+    flex-wrap: wrap;
+  }
+  .nav-links li {
+    margin-left: 0.75rem;
+  }
+  .hero h2 {
+    font-size: 2.2rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+}
